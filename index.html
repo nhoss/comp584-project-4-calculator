@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Calculator App</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <section class="calculator-screen" id="screen">0</section>
+
+      <section class="calculator-buttons">
+        <button class="btn function span-2" data-action="clear">C</button>
+        <button class="btn function" data-action="backspace">←</button>
+        <button class="btn operator" data-action="operator" data-value="divide">÷</button>
+
+        <button class="btn number" data-action="number" data-value="7">7</button>
+        <button class="btn number" data-action="number" data-value="8">8</button>
+        <button class="btn number" data-action="number" data-value="9">9</button>
+        <button class="btn operator" data-action="operator" data-value="multiply">×</button>
+
+        <button class="btn number" data-action="number" data-value="4">4</button>
+        <button class="btn number" data-action="number" data-value="5">5</button>
+        <button class="btn number" data-action="number" data-value="6">6</button>
+        <button class="btn operator" data-action="operator" data-value="subtract">-</button>
+
+        <button class="btn number" data-action="number" data-value="1">1</button>
+        <button class="btn number" data-action="number" data-value="2">2</button>
+        <button class="btn number" data-action="number" data-value="3">3</button>
+        <button class="btn operator" data-action="operator" data-value="add">+</button>
+
+        <button class="btn number span-3" data-action="number" data-value="0">0</button>
+        <button class="btn operator" data-action="equals">=</button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
