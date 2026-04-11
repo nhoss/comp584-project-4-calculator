@@ -1,82 +1,96 @@
+/* Makes box sizing consistent across all elements */
 html {
-    box-sizing: border-box;
-  }
-  
-  *,
-  *:before,
-  *:after {
-    box-sizing: inherit;
-  }
-  
-  body {
-    padding: 0;
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    background: #ffffff;
-    font-family: Arial, Helvetica, sans-serif;
-  }
-  
-  .wrapper {
-    width: 400px;
-  }
-  
-  .calculator-screen {
-    width: 100%;
-    height: 100px;
-    background: #000000;
-    color: #ffffff;
-    display: flex;
-    justify-content: flex-end;
-    align-items: flex-start;
-    padding: 14px 12px;
-    font-size: 3rem;
-    font-weight: 300;
-    overflow: hidden;
-    user-select: none;
-  }
-  
-  .calculator-buttons {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-  }
-  
-  .btn {
-    height: 82px;
-    border: 1px solid #333333;
-    background: #d3d3d3;
-    color: #000000;
-    font-size: 2rem;
-    cursor: pointer;
-    outline: none;
-    transition: filter 0.15s ease, transform 0.05s ease;
-  }
-  
-  .btn:hover {
-    filter: brightness(1.08);
-  }
-  
-  .btn:active {
-    filter: brightness(0.92);
-    transform: scale(0.98);
-  }
-  
-  .function {
-    background: #cfcfd1;
-  }
-  
-  .operator {
-    background: #d9984a;
-    color: #ffffff;
-    font-weight: bold;
-  }
-  
-  .span-2 {
-    grid-column: span 2;
-  }
-  
-  .span-3 {
-    grid-column: span 3;
-  }
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+/* Center the calculator on the page */
+body {
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container for calculator */
+.wrapper {
+  width: 400px; /* fixed width required by assignment */
+}
+
+/* SCREEN STYLING */
+.calculator-screen {
+  width: 100%;
+  height: 100px;
+  background: #000000;
+  color: #ffffff;
+
+  /* Flexbox used to align text */
+  display: flex;
+  justify-content: flex-end; /* pushes text to the right */
+  align-items: flex-start;
+
+  padding: 14px 12px;
+  font-size: 3rem;
+  font-weight: 300;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* BUTTON GRID LAYOUT */
+.calculator-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+}
+
+/* GENERAL BUTTON STYLING */
+.btn {
+  height: 82px;
+  border: 1px solid #333;
+  background: #d3d3d3;
+  font-size: 2rem;
+  cursor: pointer;
+
+  /* Smooth hover/active effects */
+  transition: filter 0.15s ease, transform 0.05s ease;
+}
+
+/* Hover effect */
+.btn:hover {
+  filter: brightness(1.08);
+}
+
+/* Click effect */
+.btn:active {
+  filter: brightness(0.92);
+  transform: scale(0.98);
+}
+
+/* Function buttons (C, backspace) */
+.function {
+  background: #cfcfd1;
+}
+
+/* Operator buttons (+ - × ÷ =) */
+.operator {
+  background: #d9984a;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Grid spanning */
+.span-2 {
+  grid-column: span 2;
+}
+
+.span-3 {
+  grid-column: span 3;
+}
