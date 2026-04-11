@@ -1,24 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <!-- Basic page setup -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>Calculator App</title>
 
+    <!-- Link to CSS file -->
     <link rel="stylesheet" href="style.css">
   </head>
 
   <body>
     <div class="wrapper">
+      
+      <!-- SCREEN SECTION: displays current number or result -->
       <section class="calculator-screen" id="screen">0</section>
 
+      <!-- BUTTON SECTION: all calculator buttons -->
       <section class="calculator-buttons">
+
+        <!-- Function buttons -->
         <button class="btn function span-2" data-action="clear">C</button>
         <button class="btn function" data-action="backspace">←</button>
         <button class="btn operator" data-action="operator" data-value="divide">÷</button>
 
+        <!-- Number buttons -->
         <button class="btn number" data-action="number" data-value="7">7</button>
         <button class="btn number" data-action="number" data-value="8">8</button>
         <button class="btn number" data-action="number" data-value="9">9</button>
@@ -36,9 +44,11 @@
 
         <button class="btn number span-3" data-action="number" data-value="0">0</button>
         <button class="btn operator" data-action="equals">=</button>
+
       </section>
     </div>
 
+    <!-- Link to JavaScript file -->
     <script src="script.js"></script>
   </body>
 </html>
